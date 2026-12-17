@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Sostener-trayectorias-prevenir-el-abandono-a2bqgsexdf8q87n
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
